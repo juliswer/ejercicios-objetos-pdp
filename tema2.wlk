@@ -180,6 +180,10 @@ class Entrenador {
     }
   }
 
+  method vencioA(rival) = vencidos.contains(rival)
+
+  method superadoPor(rival) = rival.vencioA(self)
+
   method esMaestroPokemon()= criterioDeMaestria.esMaestro(self)
 }
 
